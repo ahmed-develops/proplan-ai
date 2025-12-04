@@ -1,0 +1,5 @@
+{
+  "name": "ProPlan AI",
+  "description": "A smart project management tool with Gantt charts, dependency tracking, auto-scheduling, and AI-powered project plan generation.",
+  "requestFramePermissions": []
+}
